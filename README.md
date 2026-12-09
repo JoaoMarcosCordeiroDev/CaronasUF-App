@@ -1,3 +1,4 @@
+
  ## ```App Development + Article Publication```
 
 - É com grande felicidade que venho aqui compartilhar com vocês essa conquista, o projeto CaronasUF e quais foram suas inspirações.
@@ -33,6 +34,7 @@ prioriza qualidade de desempenho, personalização, escalabilidade e longevidade
 Palavras-chaves: Catástrofes Climáticas; Sustentabilidade; Aplicativo de Carona.
 
 
+[monografia_joaomarcos__definitiva.pdf](https://github.com/user-attachments/files/36073178/monografia_joaomarcos__definitiva.pdf)
 
 ## ```~~~-> ```
 ##  ``` Theme: Proposal for a Ride-Sharing App to Address Transportation Needs at the Federal University of Jataí. ```
@@ -50,6 +52,8 @@ climate change. The project outlines the stages of the carpool app development, 
 methodology that prioritizes performance quality, customization, scalability, and longevity.
 Key-words: Climate Disasters; Sustainability; Carpooling App.
 
+
+[monografia_joaomarcos__definitiva.pdf](https://github.com/user-attachments/files/36073205/monografia_joaomarcos__definitiva.pdf)
 
 - Stack Tecnológica
   
